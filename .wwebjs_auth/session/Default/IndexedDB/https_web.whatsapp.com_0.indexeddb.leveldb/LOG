@@ -1,0 +1,28 @@
+2026/01/03-15:40:38.909 5898 Reusing MANIFEST C:\Users\jk417\OneDrive\Desktop\whatsapp-bot\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/01/03-15:40:38.910 5898 Recovering log #624
+2026/01/03-15:40:38.958 5898 Reusing old log C:\Users\jk417\OneDrive\Desktop\whatsapp-bot\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/000624.log 
+2026/01/03-15:40:43.093 51d4 Level-0 table #635: started
+2026/01/03-15:40:43.124 51d4 Level-0 table #635: 579450 bytes OK
+2026/01/03-15:40:43.126 51d4 Delete type=0 #624
+2026/01/03-15:40:43.129 51d4 Manual compaction at level-0 from '\x00+\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00,\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/01/03-15:40:43.242 51d4 Compacting 1@1 + 9@2 files
+2026/01/03-15:40:43.410 51d4 Generated table #636@1: 89671 keys, 2244851 bytes
+2026/01/03-15:40:43.562 51d4 Generated table #637@1: 28941 keys, 2207201 bytes
+2026/01/03-15:40:43.744 51d4 Generated table #638@1: 60340 keys, 2229106 bytes
+2026/01/03-15:40:43.808 51d4 Generated table #639@1: 4791 keys, 2149093 bytes
+2026/01/03-15:40:43.890 51d4 Generated table #640@1: 17196 keys, 2203620 bytes
+2026/01/03-15:40:44.015 51d4 Generated table #641@1: 32822 keys, 2202257 bytes
+2026/01/03-15:40:44.196 51d4 Generated table #642@1: 76985 keys, 2220169 bytes
+2026/01/03-15:40:44.210 51d4 Generated table #643@1: 3210 keys, 90721 bytes
+2026/01/03-15:40:44.210 51d4 Compacted 1@1 + 9@2 files => 15547018 bytes
+2026/01/03-15:40:44.211 51d4 compacted to: files[ 0 0 8 0 0 0 0 ]
+2026/01/03-15:40:44.212 51d4 Delete type=2 #622
+2026/01/03-15:40:44.212 51d4 Delete type=2 #623
+2026/01/03-15:40:44.212 51d4 Delete type=2 #626
+2026/01/03-15:40:44.212 51d4 Delete type=2 #627
+2026/01/03-15:40:44.213 51d4 Delete type=2 #628
+2026/01/03-15:40:44.213 51d4 Delete type=2 #629
+2026/01/03-15:40:44.213 51d4 Delete type=2 #630
+2026/01/03-15:40:44.213 51d4 Delete type=2 #631
+2026/01/03-15:40:44.213 51d4 Delete type=2 #632
+2026/01/03-15:40:44.213 51d4 Delete type=2 #635
